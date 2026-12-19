@@ -1,0 +1,8 @@
+CREATE TABLE IF NOT EXISTS orders (
+    id SERIAL PRIMARY KEY,
+    customer_id INTEGER NOT NULL,
+    medicine TEXT NOT NULL,
+    dosage TEXT NOT NULL,
+    quantity INTEGER NOT NULL DEFAULT 0,
+    paid BOOLEAN NOT NULL DEFAULT FALSE
+);
