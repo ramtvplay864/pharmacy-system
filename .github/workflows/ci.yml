@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      DOCKERHUB_USER: ci
+      DB_PASSWORD: ci-password
+    steps:
+      - name: Получить код
+        uses: actions/checkout@v4
+
+      - name: Проверить docker-compose.yml
+        uses: docker compose config --quiet
+
+      - name: Собрать образы всех сервисов
+        uses: docker compose build
+
+      - name: Проверить скрипт check.sh
+        uses: bash -n scripts/check.sh
