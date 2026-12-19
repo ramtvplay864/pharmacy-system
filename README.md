@@ -53,4 +53,4 @@ curl http://localhost:8080/api/notifications
 
 - `ramtvplay864/pharmacy-customers:1.0`
 - `ramtvplay864/pharmacy-orders:1.0`
-- `ramtvplay864/pharmacy-notify:1.0`
+- `ramtvplay864/pharmacy-notify:1.0
