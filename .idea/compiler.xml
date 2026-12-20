@@ -7,8 +7,8 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="orders-service" />
-        <module name="notify-service" />
         <module name="customers-service" />
+        <module name="notify-service" />
       </profile>
     </annotationProcessing>
   </component>
